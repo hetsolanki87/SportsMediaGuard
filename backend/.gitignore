@@ -1,0 +1,14 @@
+# Ignore heavy dependencies
+node_modules/
+
+# Ignore environment variables (sensitive data)
+.env
+
+# Ignore build outputs and cache
+dist/
+.vite/
+build/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
